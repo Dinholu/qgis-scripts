@@ -1,0 +1,4 @@
+area,enabled,bbox_minx,bbox_miny,bbox_maxx,bbox_maxy,buffer_km,use_rectangle,split_axis,split_value,label_a,label_b
+madeira,1,-17.6,32.5,-16.7,33.5,100,0,lat,,north,south
+canaria,1,-18.5,27.5,-13.5,29.5,100,0,,,,
+acores,1,-31.5,36.0,-24.0,40.0,100,0,,,,
